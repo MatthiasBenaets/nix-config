@@ -337,4 +337,10 @@ with lib;
     systemd.services."getty@tty1".enable = false;
     systemd.services."autovt@tty1".enable = false;
   };
+  # define gtk variables, to avoid crash while folder choosing for seafile-client
+  environment.sessionVariables.XDG_DATA_DIRS = [
+    "${pkgs.gtk3}/share/gsettings-schemas/${pkgs.gtk3.name}"
+    "${pkgs.gsettings-desktop-schemas}/share/gsettings-schemas/${pkgs.gsettings-desktop-schemas.name}"
+  ];
+
 }
