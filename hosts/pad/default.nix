@@ -32,6 +32,7 @@
     default = 0;
   };
   boot.kernelParams = [
+    "video=DSI-1:panel_orientation=right_side_up"
     "fbcon=rotate:1"
     "ignore_loglevel"
   ];
@@ -46,6 +47,11 @@
     device = "/swapfile";
     size = 8 * 1024;
   }];
+  hardware.sensor.iio.enable = true;
+  systemd.services.iio-sensor-proxy.serviceConfig.ReadWritePaths = [
+    "/sys/devices/pci0000:00/0000:00:17.1/i2c_designware.3/i2c-3/i2c-10EC5280:00/iio:device0/buffer"
+  ];
+  environment.systemPackages = with pkgs; [ xournalpp ];
 }
 
 
