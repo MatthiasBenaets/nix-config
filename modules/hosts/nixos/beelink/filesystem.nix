@@ -25,13 +25,13 @@
       swapDevices = [ ];
 
       fileSystems."/storage" = {
-        device = "//192.168.0.3/storage";
+        device = "//10.0.20.3/storage";
         fsType = "cifs";
         options = smbOptions;
       };
 
       fileSystems."/media" = {
-        device = "//192.168.0.3/media";
+        device = "//10.0.20.3/media";
         fsType = "cifs";
         options = smbOptions;
       };

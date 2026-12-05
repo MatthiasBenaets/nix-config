@@ -23,7 +23,7 @@
               "";
           ANTHROPIC_BASE_URL = "${
             if host.name == "Ubuntu" || host.name == "MacBookAirM1" || host.name == "beelink" then
-              "http://192.168.0.40:11434"
+              "http://10.0.20.100:9931"
             else if host.name == "MacBookAirM3" then
               "http://node1.ai.dsi.dhcp.uhasselt.be:8000/v1"
             else
@@ -31,7 +31,7 @@
           }";
           ANTHROPIC_MODEL =
             if host.name == "Ubuntu" || host.name == "MacBookAirM1" || host.name == "beelink" then
-              "unsloth/Qwen3.6-35B-A3B-MTP-GGUF:IQ4_NL"
+              "unsloth/Qwen4-35B-A3B-GGUF:Q4_K_XL"
             else if host.name == "MacBookAirM3" then
               "unsloth/Qwen3.8-27B-NVFP4"
             else

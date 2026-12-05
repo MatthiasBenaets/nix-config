@@ -29,15 +29,12 @@
 
       ollamaProvider = {
         ollama = {
-          baseUrl = "http://192.168.0.40:8080/v1";
+          baseUrl = "http://10.0.20.100:9931/v1";
           api = "openai-completions";
           apiKey = "$LLAMA_API";
           models = builtins.map withDefaults [
-            # { id = "gemma-4-26B-A4B-it-qat-GGUF:UD-Q4_K_XL"; }
-            # { id = "Qwen3.6-35B-A3B-MTP-GGUF:UD-IQ4_NL"; }
-            { id = "unsloth/gemma-4-26B-A4B-it-qat-GGUF:Q4_K_XL"; }
             { id = "unsloth/Qwen3.6-35B-A3B-MTP-GGUF:IQ4_NL"; }
-            { id = "ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF:IQ3_XXS"; }
+            { id = "unsloth/Qwen4-35B-A3B-GGUF:Q4_K_XL"; }
           ];
         };
       };
@@ -171,7 +168,7 @@
                 "beelink"
               ]
             then
-              "unsloth/Qwen3.6-35B-A3B-MTP-GGUF:IQ4_NL"
+              "unsloth/Qwen4-35B-A3B-GGUF:Q4_K_XL"
             else if host.name == "MacBookAirM3" then
               "unsloth/Qwen3.8-27B-NVFP4"
             else

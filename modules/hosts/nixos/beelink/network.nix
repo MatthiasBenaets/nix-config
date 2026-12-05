@@ -10,11 +10,11 @@
           enp2s0.useDHCP = true;
         };
         enableIPv6 = false;
-        defaultGateway = "192.168.0.1";
-        nameservers = [
-          "192.168.0.4"
-          "1.1.1.1"
-        ];
+        defaultGateway = "10.0.10.1";
+        # nameservers = [
+        #   "10.0.20.4"
+        #   "1.1.1.1"
+        # ];
         firewall.enable = false;
       };
     };

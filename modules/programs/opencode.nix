@@ -22,17 +22,15 @@
           npm = "@ai-sdk/openai-compatible";
           name = "Ollama";
           options = {
-            baseURL = "http://192.168.0.40:8080/v1";
+            baseURL = "http://10.0.20.100:9931/v1";
             apiKey = "{env:LLAMA_API}";
           };
           models = {
-            # "hf.co/unsloth/gemma-4-26B-A4B-it-qat-GGUF:UD-Q4_K_XL" = {
-            "unsloth/gemma-4-26B-A4B-it-qat-GGUF:Q4_K_XL" = {
-              name = "gemma-4-26B-A4B-it-qat-GGUF:UD-Q4_K_XL";
-              modelID = "gemma-4-26B-A4B-it-qat-GGUF:UD-Q4_K_XL";
+            "unsloth/Qwen4-35B-A3B-GGUF:Q4_K_XL" = {
+              name = "Qwen4-35B-A3B-GGUF:Q4_K_XL";
+              modelID = "Qwen4-35B-A3B-GGUF:Q4_K_XL";
               tools = true;
             };
-            # "hf.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF:UD-IQ4_NL" = {
             "unsloth/Qwen3.6-35B-A3B-MTP-GGUF:IQ4_NL" = {
               name = "Qwen3.6-35B-A3B-MTP-GGUF:UD-IQ4_NL";
               modelID = "Qwen3.6-35B-A3B-MTP-GGUF:UD-IQ4_NL";
