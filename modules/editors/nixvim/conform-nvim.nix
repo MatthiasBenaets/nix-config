@@ -3,11 +3,10 @@
     { pkgs, ... }:
     {
       extraPackages = with pkgs; [
-        black
-        isort
         nixfmt
         prettier
         phpPackages.php-cs-fixer
+        ruff
         rustfmt
         stylua
         opentofu
@@ -27,8 +26,8 @@
               nix = [ "nixfmt" ];
               php = [ "php_cs_fixer" ];
               python = [
-                "isort"
-                "black"
+                "ruff_organize_imports"
+                "ruff_format"
               ];
               rust = {
                 __unkeyed-1 = "rustfmt";

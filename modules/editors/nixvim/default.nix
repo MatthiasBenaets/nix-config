@@ -23,13 +23,14 @@ let
       git
       go
       nodejs
-      (python3.withPackages (
-        ps: with ps; [
-          pip
-        ]
-      ))
+      # (python3.withPackages (
+      #   ps: with ps; [
+      #     pip
+      #   ]
+      # ))
       ripgrep
       rustc
+      uv
       # zig
       inputs.zig.packages.${pkgs.stdenv.hostPlatform.system}.master
     ];

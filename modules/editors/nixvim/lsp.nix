@@ -55,7 +55,12 @@
               formatting.command = [ "nixfmt" ];
             };
           };
-          pyright.enable = true;
+          ruff = {
+            enable = true;
+            onAttach.function = ''
+              client.server_capabilities.hoverProvider = false
+            '';
+          };
           rust_analyzer = {
             enable = true;
             installCargo = true;
@@ -94,9 +99,9 @@
               ];
             };
           };
-          # terraformls.enable = true;
           tofu_ls.enable = true;
           ts_ls.enable = true;
+          ty.enable = true;
           zls.enable = true;
         };
       };
