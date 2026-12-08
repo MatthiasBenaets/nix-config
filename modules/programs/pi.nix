@@ -46,7 +46,7 @@
           apiKey = "$WORK_VLLM_API";
           models = builtins.map withDefaults [
             {
-              id = "unsloth/Qwen3.8-27B-NVFP4";
+              id = "Qwen/Qwen4-35B-A3B-FP8";
               input = [
                 "text"
                 "image"
@@ -56,7 +56,7 @@
                 minimal = null;
                 low = "low";
                 medium = "medium";
-                high = null;
+                high = "high";
                 xhigh = "xhigh";
               };
             }
@@ -68,7 +68,7 @@
           apiKey = "$WORK_LITELLM_USER_API";
           models = builtins.map withDefaults [
             {
-              id = "unsloth/Qwen3.8-27B-NVFP4";
+              id = "Qwen/Qwen4-35B-A3B-FP8";
               input = [
                 "text"
                 "image"
@@ -78,7 +78,7 @@
                 minimal = null;
                 low = "low";
                 medium = "medium";
-                high = null;
+                high = "high";
                 xhigh = "xhigh";
               };
             }
@@ -170,7 +170,7 @@
             then
               "unsloth/Qwen4-35B-A3B-GGUF:Q4_K_XL"
             else if host.name == "MacBookAirM3" then
-              "unsloth/Qwen3.8-27B-NVFP4"
+              "Qwen/Qwen4-35B-A3B-FP8"
             else
               "";
           defaultProjectTrust = "ask";
