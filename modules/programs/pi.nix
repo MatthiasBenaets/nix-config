@@ -181,6 +181,7 @@
             "npm:pi-web-access"
             "npm:@gotgenes/pi-permission-system"
             "npm:pi-nvim"
+            "npm:@firstpick/pi-extension-grill-me"
           ];
           retry = {
             enabled = true;
@@ -250,7 +251,8 @@
               "mcpServers": {
                 "slidev": {
                   "transport": "streamable-http",
-                  "url": "http://localhost:3030/__mcp"
+                  "url": "http://localhost:3030/__mcp",
+                  "enabled": false
                 }
               }
             }
