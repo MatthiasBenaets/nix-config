@@ -31,7 +31,6 @@
     pciutils
     powertop
     psmisc
-    ranger
     sshfs
     #    texliveFull #for cv, large!
     usbutils
@@ -53,7 +52,7 @@
     python3
     tmux
     docker-compose
-  ] ++ (with stable; [ audacity ]);
+  ] ++ (with stable; [ audacity ranger ]);
   nixpkgs.config.permittedInsecurePackages = [
     "jitsi-meet-1.0.9365"
   ];
