@@ -40,7 +40,7 @@
   # the password using the " passwd " command after the first boot.
 
   server.enable = true;
-  jitsi.enable = true;
+  #  jitsi.enable = true;
   gradient-ci.enable = true;
 
   networking.wireless.enable = lib.mkForce false; #todo delete, wpa was blocking rebuild
