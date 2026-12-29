@@ -18,7 +18,7 @@
       }
       {
         mode = "i";
-        key = "jk";
+        key = "kj";
         action = "<ESC>";
         options.desc = "Exit Insert Mode";
       }
