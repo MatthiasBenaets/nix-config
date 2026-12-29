@@ -253,6 +253,11 @@
                   "transport": "streamable-http",
                   "url": "http://localhost:3030/__mcp",
                   "enabled": false
+                },
+                "pp-terminal": {
+                  "command": "/Users/matthias/.venv/bin/pp-terminal",
+                  "args": ["--file", "/Users/matthias/Desktop/Aandelen.xml", "mcp"],
+                  "enabled": false
                 }
               }
             }
