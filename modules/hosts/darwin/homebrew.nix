@@ -53,6 +53,7 @@
         "httpie-desktop"
         "jellyfin-media-player"
         "love"
+        "lightcraft"
         "linearmouse"
         "macusb"
         "mkvtoolnix-app"
