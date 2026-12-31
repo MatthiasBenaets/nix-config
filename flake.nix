@@ -24,7 +24,7 @@
         inputs.nixpkgs.follows = "nixpkgs";
       };
       gradient = {
-        url = "github:caldetas/gradient/gradient-add-additional-proxy-headers";
+        url = "github:wavelens/gradient/latest";
       };
     };
 
