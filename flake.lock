@@ -59,11 +59,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1798712510,
-        "narHash": "sha256-g30ss+fIqbkyyRuwvFQBrMXDNMmykdy8voIEa3KChUc=",
+        "lastModified": 1798714842,
+        "narHash": "sha256-q+d5MU4BhlaB/udqn9NBTdXhkDz+UwUFOJApnP+PuWc=",
         "owner": "caldetas",
         "repo": "gradient",
-        "rev": "79f4534cee281105247cd3f2b4c0dd6072c69b44",
+        "rev": "63dab117a3cb8611a04fa60af8a04b1cb2a588bb",
         "type": "github"
       },
       "original": {
